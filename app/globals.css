@@ -1,5 +1,12 @@
 @import url("https://fonts.googleapis.com/css?family=Roboto&display=swap");
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme {
+  --color-dark-1: #222831;
+  --color-dark-2: #393e46;
+  --color-green-1: #00adb5;
+  --color-white-1: #eeeeee;
+
+  --font-sans: "Roboto", sans-serif;
+}
